@@ -1,32 +1,7 @@
 {
   "asset": {
     "version": "2.0",
-    "generator": "(C) 2021, Wayfair LLC. License: CC BY 4.0 International. Generated with babylon.js glTF exporter for 3dsmax 2020 v20201223.2, then hand-edited with glTF Tools for VSCode to add extensions"
-  },
-  "extensionsUsed": [
-    "KHR_materials_transmission",
-    "KHR_materials_translucency",
-    "KHR_lights_punctual",
-    "KHR_materials_volume",
-    "KHR_materials_ior"
-  ],
-  "extensions": {
-    "KHR_lights_punctual": {
-      "lights": [
-        {
-          "type": "point",
-          "intensity": 0.05
-        },
-        {
-          "type": "point",
-          "intensity": 0.05
-        },
-        {
-          "type": "point",
-          "intensity": 0.01
-        }
-      ]
-    }
+    "generator": "(C) 2021, Wayfair LLC. License: CC BY 4.0 International. Generated with babylon.js glTF exporter for 3dsmax 2020 v20201223.2, then hand-edited with glTF Tools for VSCode"
   },
   "scene": 0,
   "scenes": [
@@ -39,10 +14,7 @@
         4,
         5,
         6,
-        7,
-        8,
-        9,
-        10
+        7
       ]
     }
   ],
@@ -78,45 +50,6 @@
     {
       "mesh": 7,
       "name": "StainedGlassLamp_bulbs"
-    },
-    {
-      "name": "PointLight_Bulb1",
-      "translation": [
-        0.01,
-        0.475,
-        0.1
-      ],
-      "extensions": {
-        "KHR_lights_punctual": {
-          "light": 0
-        }
-      }
-    },
-    {
-      "name": "PointLight_Bulb2",
-      "translation": [
-        -0.01,
-        0.475,
-        -0.1
-      ],
-      "extensions": {
-        "KHR_lights_punctual": {
-          "light": 1
-        }
-      }
-    },
-    {
-      "name": "PointLight_Bulb3",
-      "translation": [
-        0.015,
-        0.29,
-        0.015
-      ],
-      "extensions": {
-        "KHR_lights_punctual": {
-          "light": 2
-        }
-      }
     }
   ],
   "meshes": [
@@ -443,7 +376,7 @@
       ],
       "min": [
         -0.08617194,
-        0,
+        0.0,
         -0.0842355043
       ],
       "type": "VEC3",
@@ -554,8 +487,7 @@
     {
       "buffer": 0,
       "byteLength": 206016,
-      "name": "bufferViewScalar",
-      "byteOffset": 0
+      "name": "bufferViewScalar"
     },
     {
       "buffer": 0,
@@ -574,7 +506,7 @@
   ],
   "buffers": [
     {
-      "uri": "StainedGlassLamp_data.bin",
+      "uri": "StainedGlassLamp.bin",
       "byteLength": 1545632
     }
   ],
@@ -626,24 +558,14 @@
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           1,
-          0.6,
+          0.4,
           0,
-          1
+          0.75
         ],
         "metallicFactor": 0,
-        "roughnessFactor": 0.2
+        "roughnessFactor": 0.1
       },
-      "extensions": {
-        "KHR_materials_transmission": {
-          "transmissionFactor": 1
-        },
-        "KHR_materials_ior": {
-          "ior": 1.46
-        },
-        "KHR_materials_volume": {
-          "thicknessFactor": 0.01
-        }
-      },
+      "alphaMode": "BLEND",
       "name": "StainedGlassLamp_beads"
     },
     {
@@ -652,22 +574,12 @@
           1,
           0,
           0,
-          1
+          0.75
         ],
         "metallicFactor": 0,
-        "roughnessFactor": 0.25
+        "roughnessFactor": 0.1
       },
-      "extensions": {
-        "KHR_materials_transmission": {
-          "transmissionFactor": 1
-        },
-        "KHR_materials_ior": {
-          "ior": 1.52
-        },
-        "KHR_materials_volume": {
-          "thicknessFactor": 0.01
-        }
-      },
+      "alphaMode": "BLEND",
       "name": "StainedGlassLamp_gems"
     },
     {
@@ -738,14 +650,14 @@
       "occlusionTexture": {
         "index": 14
       },
-      "extensions": {
-        "KHR_materials_translucency": {
-          "translucencyFactor": 1,
-          "translucencyTexture": {
-            "index": 15
-          }
-        }
+      "emissiveTexture": {
+        "index": 15
       },
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
       "alphaMode": "MASK",
       "name": "StainedGlassLamp_glass"
     },
@@ -781,12 +693,12 @@
     {
       "sampler": 0,
       "source": 1,
-      "name": "StainedGlassLamp_grill_occlusion-rough-metal.png"
+      "name": "StainedGlassLamp_grill_occlusion-rough-metal.jpg"
     },
     {
       "sampler": 0,
       "source": 2,
-      "name": "StainedGlassLamp_grill_emissive.png"
+      "name": "StainedGlassLamp_grill_emissive.jpg"
     },
     {
       "sampler": 0,
@@ -796,7 +708,7 @@
     {
       "sampler": 0,
       "source": 4,
-      "name": "StainedGlassLamp_steel_occlusion-rough-metal.png"
+      "name": "StainedGlassLamp_steel_occlusion-rough-metal.jpg"
     },
     {
       "sampler": 0,
@@ -806,17 +718,17 @@
     {
       "sampler": 0,
       "source": 6,
-      "name": "StainedGlassLamp_hardware_occlusion-rough-metal.png"
+      "name": "StainedGlassLamp_hardware_occlusion-rough-metal.jpg"
     },
     {
       "sampler": 0,
       "source": 7,
-      "name": "StainedGlassLamp_hardware_emissive.png"
+      "name": "StainedGlassLamp_hardware_emissive.jpg"
     },
     {
       "sampler": 0,
       "source": 8,
-      "name": "StainedGlassLamp_hardware_basecolor.png"
+      "name": "StainedGlassLamp_hardware_basecolor.jpg"
     },
     {
       "sampler": 0,
@@ -826,17 +738,17 @@
     {
       "sampler": 0,
       "source": 10,
-      "name": "StainedGlassLamp_base_occlusion-rough-metal.png"
+      "name": "StainedGlassLamp_base_occlusion-rough-metal.jpg"
     },
     {
       "sampler": 0,
       "source": 11,
-      "name": "StainedGlassLamp_base_emissive.png"
+      "name": "StainedGlassLamp_base_emissive.jpg"
     },
     {
       "sampler": 0,
       "source": 12,
-      "name": "StainedGlassLamp_base_basecolor.png"
+      "name": "StainedGlassLamp_base_basecolor.jpg"
     },
     {
       "sampler": 0,
@@ -846,12 +758,12 @@
     {
       "sampler": 0,
       "source": 14,
-      "name": "StainedGlassLamp_glass_occlusion-rough-metal.png"
+      "name": "StainedGlassLamp_glass_occlusion-rough-metal.jpg"
     },
     {
       "sampler": 0,
       "source": 15,
-      "name": "StainedGlassLamp_glass_transcency-clearcoat.png"
+      "name": "StainedGlassLamp_glass_emissive.jpg"
     },
     {
       "sampler": 0,
@@ -861,7 +773,7 @@
     {
       "sampler": 0,
       "source": 17,
-      "name": "StainedGlassLamp_bulbs_occlusion-rough-metal.png"
+      "name": "StainedGlassLamp_bulbs_occlusion-rough-metal.jpg"
     }
   ],
   "images": [
@@ -869,55 +781,55 @@
       "uri": "StainedGlassLamp_grill_normal.png"
     },
     {
-      "uri": "StainedGlassLamp_grill_occlusion-rough-metal.png"
+      "uri": "StainedGlassLamp_grill_occlusion-rough-metal.jpg"
     },
     {
-      "uri": "StainedGlassLamp_grill_emissive.png"
+      "uri": "StainedGlassLamp_grill_emissive.jpg"
     },
     {
       "uri": "StainedGlassLamp_grill_basecolor-alpha.png"
     },
     {
-      "uri": "StainedGlassLamp_steel_occlusion-rough-metal.png"
+      "uri": "StainedGlassLamp_steel_occlusion-rough-metal.jpg"
     },
     {
       "uri": "StainedGlassLamp_hardware_normal.png"
     },
     {
-      "uri": "StainedGlassLamp_hardware_occlusion-rough-metal.png"
+      "uri": "StainedGlassLamp_hardware_occlusion-rough-metal.jpg"
     },
     {
-      "uri": "StainedGlassLamp_hardware_emissive.png"
+      "uri": "StainedGlassLamp_hardware_emissive.jpg"
     },
     {
-      "uri": "StainedGlassLamp_hardware_basecolor.png"
+      "uri": "StainedGlassLamp_hardware_basecolor.jpg"
     },
     {
       "uri": "StainedGlassLamp_base_normal.png"
     },
     {
-      "uri": "StainedGlassLamp_base_occlusion-rough-metal.png"
+      "uri": "StainedGlassLamp_base_occlusion-rough-metal.jpg"
     },
     {
-      "uri": "StainedGlassLamp_base_emissive.png"
+      "uri": "StainedGlassLamp_base_emissive.jpg"
     },
     {
-      "uri": "StainedGlassLamp_base_basecolor.png"
+      "uri": "StainedGlassLamp_base_basecolor.jpg"
     },
     {
       "uri": "StainedGlassLamp_glass_normal.png"
     },
     {
-      "uri": "StainedGlassLamp_glass_occlusion-rough-metal.png"
+      "uri": "StainedGlassLamp_glass_occlusion-rough-metal.jpg"
     },
     {
-      "uri": "StainedGlassLamp_glass_translucency-clearcoat.png"
+      "uri": "StainedGlassLamp_glass_emissive.jpg"
     },
     {
       "uri": "StainedGlassLamp_glass_basecolor-alpha.png"
     },
     {
-      "uri": "StainedGlassLamp_bulbs_occlusion-rough-metal.png"
+      "uri": "StainedGlassLamp_bulbs_occlusion-rough-metal.jpg"
     }
   ],
   "samplers": [
