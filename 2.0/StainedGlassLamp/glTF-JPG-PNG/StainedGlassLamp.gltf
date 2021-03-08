@@ -1,7 +1,8 @@
 {
   "asset": {
     "version": "2.0",
-    "generator": "(C) 2021, Wayfair LLC. License: CC BY 4.0 International. Generated with babylon.js glTF exporter for 3dsmax 2020 v20201223.2, then hand-edited with glTF Tools for VSCode"
+    "copyright": "(C) 2021, Wayfair LLC. License: CC BY 4.0 International",
+    "generator": "Generated with babylon.js glTF exporter for 3dsmax 2020 v20201223.2, then hand-edited with glTF Tools for VSCode to add extensions"
   },
   "scene": 0,
   "scenes": [
@@ -688,7 +689,7 @@
     {
       "sampler": 0,
       "source": 0,
-      "name": "StainedGlassLamp_grill_normal.png"
+      "name": "StainedGlassLamp_grill_normal.jpg"
     },
     {
       "sampler": 0,
@@ -713,7 +714,7 @@
     {
       "sampler": 0,
       "source": 5,
-      "name": "StainedGlassLamp_hardware_normal.png"
+      "name": "StainedGlassLamp_hardware_normal.jpg"
     },
     {
       "sampler": 0,
@@ -733,7 +734,7 @@
     {
       "sampler": 0,
       "source": 9,
-      "name": "StainedGlassLamp_base_normal.png"
+      "name": "StainedGlassLamp_base_normal.jpg"
     },
     {
       "sampler": 0,
@@ -753,7 +754,7 @@
     {
       "sampler": 0,
       "source": 13,
-      "name": "StainedGlassLamp_glass_normal.png"
+      "name": "StainedGlassLamp_glass_normal.jpg"
     },
     {
       "sampler": 0,
@@ -778,7 +779,7 @@
   ],
   "images": [
     {
-      "uri": "StainedGlassLamp_grill_normal.png"
+      "uri": "StainedGlassLamp_grill_normal.jpg"
     },
     {
       "uri": "StainedGlassLamp_grill_occlusion-rough-metal.jpg"
@@ -793,7 +794,7 @@
       "uri": "StainedGlassLamp_steel_occlusion-rough-metal.jpg"
     },
     {
-      "uri": "StainedGlassLamp_hardware_normal.png"
+      "uri": "StainedGlassLamp_hardware_normal.jpg"
     },
     {
       "uri": "StainedGlassLamp_hardware_occlusion-rough-metal.jpg"
@@ -805,7 +806,7 @@
       "uri": "StainedGlassLamp_hardware_basecolor.jpg"
     },
     {
-      "uri": "StainedGlassLamp_base_normal.png"
+      "uri": "StainedGlassLamp_base_normal.jpg"
     },
     {
       "uri": "StainedGlassLamp_base_occlusion-rough-metal.jpg"
@@ -817,7 +818,7 @@
       "uri": "StainedGlassLamp_base_basecolor.jpg"
     },
     {
-      "uri": "StainedGlassLamp_glass_normal.png"
+      "uri": "StainedGlassLamp_glass_normal.jpg"
     },
     {
       "uri": "StainedGlassLamp_glass_occlusion-rough-metal.jpg"
