@@ -15,55 +15,53 @@
         {
             "nodes": [
                 0,
-                3
+                2,
+                4,
+                5
             ]
         }
     ],
     "nodes": [
         {
             "children": [
-                1,
-                2
+                1
             ],
             "mesh": 0,
+            "rotation": [
+                0.0,
+                0.7660445,
+                0.0,
+                0.642787635
+            ],
             "name": "glassDish"
         },
         {
             "mesh": 1,
-            "name": "glassDish_goldLeaf"
-        },
-        {
-            "mesh": 2,
             "name": "olives"
         },
         {
             "children": [
-                4
+                3
             ],
             "translation": [
-                0.119530216,
-                0.0303397272,
-                -0.119530238
+                -0.13847056,
+                0.0312397256,
+                -0.0969580561
             ],
             "rotation": [
-                0.653281569,
-                0.270598054,
-                -0.270598084,
-                0.65328145
+                -0.212631062,
+                -0.674379647,
+                0.6743798,
+                -0.212631017
             ],
-            "scale": [
-                0.99999994,
-                0.99999994,
-                1.0
-            ],
-            "name": "glassCover_animation"
+            "name": "glassCover_animationIOR"
         },
         {
-            "mesh": 3,
+            "mesh": 2,
             "translation": [
-                -0.169041246,
-                2.31104647E-08,
-                0.0303397272
+                -0.169041261,
+                2.33539783E-08,
+                0.0312397256
             ],
             "rotation": [
                 -0.6532815,
@@ -72,6 +70,42 @@
                 0.6532815
             ],
             "name": "glassCover"
+        },
+        {
+            "mesh": 3,
+            "rotation": [
+                0.0,
+                0.7660445,
+                0.0,
+                0.642787635
+            ],
+            "name": "goldLeaf"
+        },
+        {
+            "camera": 0,
+            "translation": [
+                1,
+                0.77,
+                0
+            ],
+            "rotation": [
+                -0.212,
+                0.676,
+                0.213,
+                0.673
+            ],
+            "name": "Camera001"
+        }
+    ],
+    "cameras": [
+        {
+            "perspective": {
+                "yfov": 0.457822353,
+                "zfar": 10000.0,
+                "znear": 0.1
+            },
+            "type": "perspective",
+            "name": "Camera001"
         }
     ],
     "meshes": [
@@ -103,7 +137,7 @@
                     "material": 1
                 }
             ],
-            "name": "glassDish_goldLeaf"
+            "name": "olives"
         },
         {
             "primitives": [
@@ -111,28 +145,28 @@
                     "attributes": {
                         "POSITION": 11,
                         "NORMAL": 12,
-                        "COLOR_0": 13,
-                        "TEXCOORD_0": 14
+                        "TEXCOORD_0": 13
                     },
                     "indices": 10,
                     "material": 2
                 }
             ],
-            "name": "olives"
+            "name": "glassCover"
         },
         {
             "primitives": [
                 {
                     "attributes": {
-                        "POSITION": 16,
-                        "NORMAL": 17,
+                        "POSITION": 15,
+                        "NORMAL": 16,
+                        "COLOR_0": 17,
                         "TEXCOORD_0": 18
                     },
-                    "indices": 15,
+                    "indices": 14,
                     "material": 3
                 }
             ],
-            "name": "glassCover"
+            "name": "goldLeaf"
         }
     ],
     "accessors": [
@@ -148,14 +182,14 @@
             "componentType": 5126,
             "count": 1154,
             "max": [
-                0.229711249,
-                0.0407726243,
-                0.229711249
+                0.2297113,
+                0.04167262,
+                0.2297113
             ],
             "min": [
-                -0.229711249,
-                7.41892363E-05,
-                -0.229711249
+                -0.2297113,
+                0.0009741892,
+                -0.2297113
             ],
             "type": "VEC3",
             "name": "accessorPositions"
@@ -186,7 +220,7 @@
             "bufferView": 0,
             "byteOffset": 13056,
             "componentType": 5123,
-            "count": 4608,
+            "count": 51840,
             "type": "SCALAR",
             "name": "accessorIndices"
         },
@@ -194,25 +228,25 @@
             "bufferView": 1,
             "byteOffset": 27696,
             "componentType": 5126,
-            "count": 834,
+            "count": 10992,
             "max": [
-                0.228569791,
-                0.0374143235,
-                0.228576481
+                0.1457611,
+                0.0813335,
+                0.154951856
             ],
             "min": [
-                -0.228569791,
-                -0.000433810783,
-                -0.228564054
+                -0.149238825,
+                0.004037708,
+                -0.1556646
             ],
             "type": "VEC3",
             "name": "accessorPositions"
         },
         {
             "bufferView": 1,
-            "byteOffset": 37704,
+            "byteOffset": 159600,
             "componentType": 5126,
-            "count": 834,
+            "count": 10992,
             "type": "VEC3",
             "name": "accessorNormals"
         },
@@ -220,7 +254,7 @@
             "bufferView": 2,
             "byteOffset": 18464,
             "componentType": 5126,
-            "count": 834,
+            "count": 10992,
             "type": "VEC4",
             "name": "accessorColors"
         },
@@ -228,63 +262,13 @@
             "bufferView": 3,
             "byteOffset": 9232,
             "componentType": 5126,
-            "count": 834,
-            "type": "VEC2",
-            "name": "accessorUVs"
-        },
-        {
-            "bufferView": 0,
-            "byteOffset": 22272,
-            "componentType": 5123,
-            "count": 51840,
-            "type": "SCALAR",
-            "name": "accessorIndices"
-        },
-        {
-            "bufferView": 1,
-            "byteOffset": 47712,
-            "componentType": 5126,
-            "count": 10992,
-            "max": [
-                0.145761073,
-                0.0804335,
-                0.154951856
-            ],
-            "min": [
-                -0.149238825,
-                0.00313770818,
-                -0.155664623
-            ],
-            "type": "VEC3",
-            "name": "accessorPositions"
-        },
-        {
-            "bufferView": 1,
-            "byteOffset": 179616,
-            "componentType": 5126,
-            "count": 10992,
-            "type": "VEC3",
-            "name": "accessorNormals"
-        },
-        {
-            "bufferView": 2,
-            "byteOffset": 31808,
-            "componentType": 5126,
-            "count": 10992,
-            "type": "VEC4",
-            "name": "accessorColors"
-        },
-        {
-            "bufferView": 3,
-            "byteOffset": 15904,
-            "componentType": 5126,
             "count": 10992,
             "type": "VEC2",
             "name": "accessorUVs"
         },
         {
             "bufferView": 0,
-            "byteOffset": 125952,
+            "byteOffset": 116736,
             "componentType": 5123,
             "count": 10752,
             "type": "SCALAR",
@@ -292,25 +276,25 @@
         },
         {
             "bufferView": 1,
-            "byteOffset": 311520,
+            "byteOffset": 291504,
             "componentType": 5126,
             "count": 1858,
             "max": [
-                0.1704078,
-                0.237663642,
-                0.170370221
+                0.170407787,
+                0.238563627,
+                0.170370191
             ],
             "min": [
                 -0.170370221,
-                0.0303417463,
-                -0.170407817
+                0.0312417466,
+                -0.170407787
             ],
             "type": "VEC3",
             "name": "accessorPositions"
         },
         {
             "bufferView": 1,
-            "byteOffset": 333816,
+            "byteOffset": 313800,
             "componentType": 5126,
             "count": 1858,
             "type": "VEC3",
@@ -318,9 +302,59 @@
         },
         {
             "bufferView": 3,
-            "byteOffset": 103840,
+            "byteOffset": 97168,
             "componentType": 5126,
             "count": 1858,
+            "type": "VEC2",
+            "name": "accessorUVs"
+        },
+        {
+            "bufferView": 0,
+            "byteOffset": 138240,
+            "componentType": 5123,
+            "count": 4608,
+            "type": "SCALAR",
+            "name": "accessorIndices"
+        },
+        {
+            "bufferView": 1,
+            "byteOffset": 336096,
+            "componentType": 5126,
+            "count": 924,
+            "max": [
+                0.2283677,
+                0.03799545,
+                0.228367746
+            ],
+            "min": [
+                -0.2283677,
+                -2.581076E-05,
+                -0.228367716
+            ],
+            "type": "VEC3",
+            "name": "accessorPositions"
+        },
+        {
+            "bufferView": 1,
+            "byteOffset": 347184,
+            "componentType": 5126,
+            "count": 924,
+            "type": "VEC3",
+            "name": "accessorNormals"
+        },
+        {
+            "bufferView": 2,
+            "byteOffset": 194336,
+            "componentType": 5126,
+            "count": 924,
+            "type": "VEC4",
+            "name": "accessorColors"
+        },
+        {
+            "bufferView": 3,
+            "byteOffset": 112032,
+            "componentType": 5126,
+            "count": 924,
             "type": "VEC2",
             "name": "accessorUVs"
         },
@@ -354,33 +388,33 @@
         {
             "buffer": 0,
             "byteOffset": 147456,
-            "byteLength": 356112,
+            "byteLength": 358272,
             "byteStride": 12,
             "name": "bufferViewFloatVec3"
         },
         {
             "buffer": 0,
-            "byteOffset": 503568,
-            "byteLength": 207680,
+            "byteOffset": 505728,
+            "byteLength": 209120,
             "byteStride": 16,
             "name": "bufferViewFloatVec4"
         },
         {
             "buffer": 0,
-            "byteOffset": 711248,
-            "byteLength": 118704,
+            "byteOffset": 714848,
+            "byteLength": 119424,
             "byteStride": 8,
             "name": "bufferViewFloatVec2"
         },
         {
             "buffer": 0,
-            "byteOffset": 829952,
+            "byteOffset": 834272,
             "byteLength": 120,
             "name": "bufferViewAnimationFloatScalar"
         },
         {
             "buffer": 0,
-            "byteOffset": 830072,
+            "byteOffset": 834392,
             "byteLength": 480,
             "name": "bufferViewAnimationFloatVec4"
         }
@@ -388,18 +422,21 @@
     "buffers": [
         {
             "uri": "PearlGoldOliveCoveredGlassDish.bin",
-            "byteLength": 830552
+            "byteLength": 834872
         }
     ],
     "materials": [
         {
             "name": "glassDish",
             "pbrMetallicRoughness": {
-                "baseColorTexture": {
-                    "index": 2
-                },
-                 "metallicFactor": 0,
-                "roughnessFactor": 0.15
+                "baseColorFactor": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 1
             },
             "occlusionTexture": {
                 "index": 0
@@ -410,7 +447,11 @@
                 },
                 "KHR_materials_specular": {
                     "specularFactor": 1,
-                    "specularColorFactor": [2,2,2],
+                    "specularColorFactor": [
+                        2,
+                        2,
+                        2
+                    ],
                     "specularColorTexture": {
                         "index": 1
                     }
@@ -418,62 +459,54 @@
             }
         },
         {
-            "name": "goldLeaf",
-            "pbrMetallicRoughness": {
-                "baseColorTexture": {
-                    "index": 5
-                },
-                "metallicRoughnessTexture": {
-                    "index": 4
-                }
-            },
-            "normalTexture": {
-                "index": 3,
-                "scale": 1
-            },
-            "occlusionTexture": {
-                "index": 4
-            },
-            "alphaMode": "MASK"
-        },
-        {
             "name": "olives",
             "pbrMetallicRoughness": {
                 "baseColorTexture": {
-                    "index": 8
+                    "index": 4
                 },
+                "metallicFactor": 0,
+                "roughnessFactor": 1,
                 "metallicRoughnessTexture": {
-                    "index": 7
+                    "index": 3
                 }
             },
             "normalTexture": {
-                "index": 6,
-                "scale": 2
+                "index": 2,
+                "scale": 1
             },
             "occlusionTexture": {
-                "index": 7
+                "index": 3
             }
         },
         {
             "name": "glassCover",
             "pbrMetallicRoughness": {
-                "baseColorTexture": {
-                    "index": 12
-                },
+                "baseColorFactor": [
+                    1,
+                    1,
+                    1,
+                    1
+                ],
                 "metallicFactor": 0,
                 "roughnessFactor": 0.2
             },
             "normalTexture": {
-                "index": 9,
-                "scale": 0.5
+                "index": 5,
+                "scale": 2
             },
             "extensions": {
-                "KHR_materials_ior": {"ior": 1.5},
+                "KHR_materials_ior": {
+                    "ior": 1.5
+                },
                 "KHR_materials_specular": {
                     "specularFactor": 1,
-                    "specularColorFactor": [2,2,2],
+                    "specularColorFactor": [
+                        2,
+                        2,
+                        2
+                    ],
                     "specularColorTexture": {
-                        "index": 11
+                        "index": 7
                     }
                 },
                 "KHR_materials_transmission": {
@@ -482,10 +515,29 @@
                 "KHR_materials_volume": {
                     "thicknessFactor": 0.2,
                     "thicknessTexture": {
-                        "index": 10
+                        "index": 6
                     }
                 }
             }
+        },
+        {
+            "name": "goldLeaf",
+            "pbrMetallicRoughness": {
+                "baseColorTexture": {
+                    "index": 10
+                },
+                "metallicRoughnessTexture": {
+                    "index": 9
+                }
+            },
+            "normalTexture": {
+                "index": 8,
+                "scale": 1
+            },
+            "occlusionTexture": {
+                "index": 9
+            },
+            "alphaMode": "MASK"
         }
     ],
     "textures": [
@@ -502,57 +554,47 @@
         {
             "sampler": 0,
             "source": 2,
-            "name": "glassdish_col.png"
-        },
-        {
-            "sampler": 0,
-            "source": 3,
-            "name": "goldleaf_nrm.png"
-        },
-        {
-            "sampler": 0,
-            "source": 4,
-            "name": "goldleaf_orm.png"
-        },
-        {
-            "sampler": 0,
-            "source": 5,
-            "name": "goldleaf_col.png"
-        },
-        {
-            "sampler": 0,
-            "source": 6,
             "name": "olives_nrm.png"
         },
         {
             "sampler": 0,
-            "source": 7,
+            "source": 3,
             "name": "olives_orm.png"
         },
         {
             "sampler": 0,
-            "source": 8,
+            "source": 4,
             "name": "olives_col.png"
         },
         {
             "sampler": 0,
-            "source": 9,
+            "source": 5,
             "name": "glasscover_nrm.png"
         },
         {
             "sampler": 0,
-            "source": 10,
+            "source": 6,
             "name": "glasscover_thick.png"
         },
         {
             "sampler": 0,
-            "source": 11,
+            "source": 7,
             "name": "glasscover_spec.png"
         },
         {
             "sampler": 0,
-            "source": 12,
-            "name": "glasscover_col.png"
+            "source": 8,
+            "name": "goldleaf_nrm.png"
+        },
+        {
+            "sampler": 0,
+            "source": 9,
+            "name": "goldleaf_orm.png"
+        },
+        {
+            "sampler": 0,
+            "source": 10,
+            "name": "goldleaf_col.png"
         }
     ],
     "images": [
@@ -561,18 +603,6 @@
         },
         {
             "uri": "./glassdish_spec.png"
-        },
-        {
-            "uri": "./glassdish_col.png"
-        },
-        {
-            "uri": "./goldleaf_nrm.png"
-        },
-        {
-            "uri": "./goldleaf_orm.png"
-        },
-        {
-            "uri": "./goldleaf_col.png"
         },
         {
             "uri": "./olives_nrm.png"
@@ -593,7 +623,13 @@
             "uri": "./glasscover_spec.png"
         },
         {
-            "uri": "./glasscover_col.png"
+            "uri": "./goldleaf_nrm.png"
+        },
+        {
+            "uri": "./goldleaf_orm.png"
+        },
+        {
+            "uri": "./goldleaf_col.png"
         }
     ],
     "samplers": [
@@ -608,7 +644,7 @@
                 {
                     "sampler": 0,
                     "target": {
-                        "node": 3,
+                        "node": 2,
                         "path": "rotation"
                     }
                 }
